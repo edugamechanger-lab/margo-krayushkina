@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Марго Краюшкина — учу школьные команды работать с нейросетями</title>
+<meta property="og:title" content="Марго Краюшкина: учу школьные команды работать с нейросетями">
+<meta property="og:description" content="Учитель-методист, больше 10 лет в образовании.">
+<meta property="og:image" content="https://edugamechanger-lab.github.io/margo-krayushkina/img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--v:#5F5CF5;--vd:#23214F;--vl:#F6F5FF;--tx:#3A3866;--r:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Onest,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tx);background:#fff;line-height:1.55;font-size:17px}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:80px 0}
+h1,h2,h3{font-weight:800;color:var(--vd);line-height:1.1}
+h2{font-size:clamp(28px,4vw,38px);text-transform:uppercase;margin-bottom:12px}
+h1,h2,h3,h4{text-wrap:balance}
+p,blockquote,.quote{text-wrap:pretty}
+h2{letter-spacing:.015em}
+.hero h1{letter-spacing:.01em}
+.lead{font-size:18px;max-width:680px;margin-bottom:36px}
+.btn{display:inline-block;padding:16px 28px;border-radius:16px;background:#fff;color:var(--v);font-weight:700;text-decoration:none;font-size:16px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5)}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #ece9ff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+nav b{color:var(--vd);font-weight:800}
+nav .links{display:flex;gap:22px;font-size:15px;font-weight:500}
+nav .links a{text-decoration:none;color:var(--tx)}
+nav .links a:hover{color:var(--v)}
+.hero{background:linear-gradient(135deg,#4b48e6 0%,#6d5cf7 55%,#8a6bff 100%);color:#fff;padding:72px 0 80px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:6px 14px;border-radius:999px;font-size:14px;margin-bottom:22px}
+.hero h1{color:#fff;font-size:clamp(44px,7vw,76px);text-transform:uppercase}
+.hero h1 span{display:inline-block;background:#fff;color:var(--vd);padding:0 12px;border-radius:12px;transform:rotate(-1.5deg);margin-top:6px}
+.hero p{font-size:19px;margin:26px 0 32px;max-width:540px;color:#eceaff}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.photo{border-radius:28px;overflow:hidden;box-shadow:0 24px 60px rgba(20,18,80,.35);transform:rotate(2deg);background:#fff}
+.photo img{display:block;width:100%;height:auto}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:stretch}
+.about p{margin-bottom:16px}
+.about .quote{background:var(--vl);border-radius:var(--r);padding:32px;color:var(--vd);font-weight:500;display:flex;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.stat{background:var(--vl);border-radius:var(--r);padding:26px 22px}
+.stat b{display:block;font-size:42px;font-weight:800;color:var(--v);line-height:1}
+.stat span{font-size:15px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px}
+.duo img{width:100%;height:340px;object-fit:cover;border-radius:24px;display:block}
+.mission2{font-size:22px;font-weight:700;color:var(--vd);line-height:1.3;max-width:720px;margin:0 0 40px;padding-left:18px;border-left:4px solid var(--v)}
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:40px}
+.vids.two{grid-template-columns:repeat(2,1fr)}
+.vid{display:block;background:#fff;border-radius:var(--r);overflow:hidden;text-decoration:none;box-shadow:0 6px 24px rgba(95,92,245,.08);transition:transform .15s}
+.vid:hover{transform:translateY(-4px)}
+.vid .th{position:relative;aspect-ratio:16/9;background:var(--vd)}
+.vid .th img{width:100%;height:100%;object-fit:cover;display:block}
+.vid .th i{position:absolute;right:14px;bottom:14px;width:46px;height:46px;border-radius:50%;background:var(--v);display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.vid .th i:after{content:"";border-left:14px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.vid .b{padding:18px 22px 22px}
+.vid .tagl{font-size:13px;font-weight:700;color:var(--v);text-transform:uppercase;letter-spacing:.04em}
+.vid h4{font-size:18px;line-height:1.25;color:var(--vd);margin-top:6px;font-weight:800}
+.alt{background:var(--vl)}
+h3.sub{font-size:20px;line-height:1.25;margin:0 0 20px;text-transform:none}
+.rows{display:grid;gap:56px;margin-top:40px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.row.rev img{order:2}
+.row img{width:100%;height:340px;object-fit:cover;border-radius:var(--r);display:block;box-shadow:0 10px 30px rgba(95,92,245,.15)}
+.row h3{font-size:24px;margin:14px 0 10px;color:var(--vd)}
+.row p{font-size:17px;line-height:1.55;color:#4a4880}
+.row .ico{width:56px;height:56px;border-radius:16px;background:#fff;border:1px solid #e3e0ff;color:var(--v);display:grid;place-items:center;margin-bottom:18px}
+.row .ico svg{width:28px;height:28px}
+.socials{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.soc{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--v);color:#fff;text-decoration:none;transition:background .15s,transform .15s}
+.soc:hover{background:var(--vd);transform:translateY(-2px)}
+.note{font-size:13px;line-height:1.5;color:#7d7ba8;margin-top:36px;max-width:560px}
+.car-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.arrows{display:flex;gap:10px;margin-bottom:36px}
+.arrows button{width:48px;height:48px;border-radius:14px;border:2px solid var(--v);background:#fff;color:var(--v);font-size:22px;font-weight:700;cursor:pointer;font-family:inherit}
+.arrows button:hover{background:var(--v);color:#fff}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-width:thin;scrollbar-color:var(--v) #ece9ff}
+.slide{flex:0 0 auto;width:min(340px,78vw);height:460px;border-radius:24px;overflow:hidden;position:relative;scroll-snap-align:start;min-width:0;background:var(--vd)}
+.slide.wide{width:min(560px,86vw)}
+.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.slide .cap{position:absolute;left:0;right:0;bottom:0;padding:60px 22px 20px;background:linear-gradient(to top,rgba(35,33,79,.92),rgba(35,33,79,0));color:#fff}
+.slide .cap b{display:block;font-size:22px;font-weight:800;line-height:1.15}
+.slide .cap span{font-size:14px;color:#dedcff}
+.reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+blockquote{background:#fff;border-radius:var(--r);padding:30px;box-shadow:0 6px 24px rgba(95,92,245,.08);position:relative}
+blockquote:before{content:"“";position:absolute;top:6px;left:22px;font-size:80px;line-height:1;color:var(--v);opacity:.25;font-weight:800}
+blockquote p{color:var(--vd);font-weight:500;margin-top:18px}
+blockquote cite{display:block;margin-top:16px;font-style:normal;font-size:14px;color:var(--v);font-weight:700}
+#reviews{background:#fff}
+.contact{background:var(--vd);color:#fff;border-radius:28px;padding:44px;display:flex;justify-content:space-between;gap:30px;align-items:center;flex-wrap:wrap}
+.contact h3{color:#fff;font-size:26px;margin-bottom:8px}
+.contact p{color:#cfcdf5}
+.contact .btn{color:var(--vd)}
+.contact .btns{display:flex;gap:12px;flex-wrap:wrap}
+footer{padding:32px 0 48px;font-size:13px;color:#7d7ba8}
+@media(max-width:860px){
+  .hero .wrap,.about{grid-template-columns:1fr}
+  .photo{transform:none}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .row{grid-template-columns:1fr;gap:20px}.row.rev img{order:0}.row img{height:240px}
+  .reviews,.vids,.vids.two,.duo{grid-template-columns:1fr}
+  .duo img{height:260px}
+  nav .links{display:none}
+  section{padding:56px 0}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:20px 16px}.stat b{font-size:32px}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <b>Марго Краюшкина</b>
+  <div class="links"><a href="#about">Обо&nbsp;мне</a><a href="#do">Чем&nbsp;занимаюсь</a><a href="#media">Видео</a><a href="#talks">Где&nbsp;выступала</a><a href="#reviews">Отзывы</a><a href="#contact">Контакты</a></div>
+</div></nav>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="tag">Учитель-методист · ИИ&nbsp;для&nbsp;школьных команд</span>
+      <h1>Марго<br><span>Краюшкина</span></h1>
+      <p>Учитель-методист, больше 10&nbsp;лет&nbsp;в&nbsp;образовании, обучила 700+&nbsp;педагогов и&nbsp;команды 10&nbsp;школ.</p>
+      <div class="cta">
+        <a class="btn" href="#about">Познакомиться поближе</a>
+        <a class="btn ghost" href="#contact">Обсудить детали</a>
+      </div>
+    </div>
+    <div class="photo"><img src="img/hero.jpg" alt="Марго на воркшопе для учителей"></div>
+  </div>
+</header>
+<section id="about">
+  <div class="wrap">
+    <h2>Обо&nbsp;мне</h2>
+    <div class="about">
+      <div>
+        <p>Больше десяти лет&nbsp;я&nbsp;преподавала русский, английский и&nbsp;французский: в&nbsp;обычной школе и&nbsp;в&nbsp;частной гимназии. Сейчас обучаю учителей и&nbsp;школьные команды внедрять нейросети в&nbsp;ежедневное использование.</p>
+        <p>Нейросеть выручает и&nbsp;меня. Задания разного уровня отнимали десятки часов: пять-шесть учебников, скриншоты, сборка по&nbsp;кусочкам. Теперь я&nbsp;описываю группу, и&nbsp;через десять минут рабочие листы с&nbsp;разноуровневыми заданиями готовы.</p>
+      </div>
+      <div class="quote">С&nbsp;нейросетями я&nbsp;работаю пять лет. Однажды дала пятиклассникам сочинение по&nbsp;картине Кончаловского: слов «красивый» и&nbsp;«пушистый» им&nbsp;вполне хватало, а&nbsp;мне&nbsp;хотелось, чтобы они&nbsp;передали настроение и&nbsp;атмосферу. Я&nbsp;предложила превратить сочинение в&nbsp;запрос для&nbsp;нейросети, чтобы она&nbsp;нарисовала картину как&nbsp;можно ближе к&nbsp;оригиналу. Дети увидели: чем&nbsp;больше деталей, тем&nbsp;интереснее картинка, а&nbsp;чем&nbsp;больше описания атмосферы и&nbsp;ощущений, тем&nbsp;ближе к&nbsp;оригиналу.</div>
+    </div>
+    <div class="duo">
+      <img src="img/about1.jpg" alt="Марго на занятии с учениками на улице">
+      <img src="img/about2.jpg" alt="Марго выступает с микрофоном">
+    </div>
+    <div class="stats">
+      <div class="stat"><b>10+</b><span>лет&nbsp;в&nbsp;образовании</span></div>
+      <div class="stat"><b>5</b><span>лет&nbsp;работы с&nbsp;нейросетями</span></div>
+      <div class="stat"><b>700+</b><span>обученных педагогов</span></div>
+      <div class="stat"><b>63&nbsp;тыс.</b><span>подписчиков в&nbsp;блогах</span></div>
+    </div>
+  </div>
+</section>
+<section id="do" class="alt">
+  <div class="wrap">
+    <h2>Чем&nbsp;занимаюсь</h2>
+    <div class="mission2">Помогаю учителям тратить меньше времени на&nbsp;подготовку к&nbsp;урокам и&nbsp;больше сил&nbsp;оставлять на&nbsp;себя и&nbsp;детей.</div>
+    <div class="rows">
+      <div class="row">
+        <img src="img/r1.jpg" alt="Воркшоп для школьной команды">
+        <div><div class="ico"><svg   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="1.75"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M14 21v-3a2 2 0 0 0-4 0v3" />   <path d="M18 4.933V21" />   <path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6" />   <path d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11" />   <path d="M6 4.933V21" />   <circle cx="12" cy="9" r="2" /> </svg> </div><h3>Практические занятия для&nbsp;школьных команд</h3><p>Провожу воркшопы для&nbsp;школьных коллективов. Осваиваем нейросети на&nbsp;повседневных задачах, чтобы после воркшопа учителя ушли с&nbsp;готовым набором материалов для&nbsp;уроков.</p></div>
+      </div>
+      <div class="row rev">
+        <img src="img/r2.jpg" alt="Марго проводит онлайн-занятие в классе">
+        <div><div class="ico"><svg   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="1.75"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M12 13h4" />   <path d="M12 18h6a2 2 0 0 1 2 2v1" />   <path d="M12 8h8" />   <path d="M12 9a4.17 4.17 0 0 1-3 4" />   <path d="M16 8V5a2 2 0 0 1 2-2" />   <path d="M6 18a4 4 0 0 1-2-7.465" />   <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" />   <path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518" />   <circle cx="16" cy="13" r=".5" fill="currentColor" />   <circle cx="18" cy="3" r=".5" fill="currentColor" />   <circle cx="20" cy="21" r=".5" fill="currentColor" />   <circle cx="20" cy="8" r=".5" fill="currentColor" /> </svg> </div><h3>Обучение по&nbsp;нейросетям для&nbsp;учителей</h3><p>Создаю свои курсы, практикумы и&nbsp;воркшопы для&nbsp;тех, кто&nbsp;хочет научиться пользоваться нейросетями сам: от&nbsp;первых запросов до&nbsp;своих игр&nbsp;и&nbsp;интерактивов.</p></div>
+      </div>
+    </div>
+    <h3 class="sub" style="margin-top:48px">Подробнее рассказываю в&nbsp;своих блогах</h3>
+    <div class="socials">
+      <a class="soc" href="https://t.me/margoiai" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="4.536 6.108 13.032 13.032" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M16.906 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+      <a class="soc" href="https://www.youtube.com/@MargoKrayushkina" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+      <a class="soc" href="https://www.instagram.com/margo.i.ai" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+      <a class="soc" href="https://www.tiktok.com/@margoiai" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+    </div>
+    <p class="note">Instagram принадлежит компании Meta, признанной экстремистской организацией в&nbsp;РФ.</p>
+  </div>
+</section>
+<section id="media">
+  <div class="wrap">
+    <h2>Видео и&nbsp;подкасты</h2>
+    <p class="lead">Если хочется сначала посмотреть, как&nbsp;я&nbsp;объясняю.</p>
+    <h3 class="sub">На&nbsp;YouTube</h3>
+    <div class="vids">
+      <a class="vid" href="https://www.youtube.com/watch?v=STZqrAr_ktE" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/STZqrAr_ktE/hqdefault.jpg" alt=""><i></i></div><div class="b"><span class="tagl">YouTube</span><h4>Как&nbsp;превратить одну страницу учебника в&nbsp;целый урок за&nbsp;5&nbsp;минут</h4></div></a>
+      <a class="vid" href="https://www.youtube.com/watch?v=2aY4F3sR4GE" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/2aY4F3sR4GE/hqdefault.jpg" alt=""><i></i></div><div class="b"><span class="tagl">YouTube</span><h4>Как&nbsp;превратить скучный PDF в&nbsp;интерактив за&nbsp;5&nbsp;минут</h4></div></a>
+      <a class="vid" href="https://www.youtube.com/watch?v=e3KDWWmTzUU" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/e3KDWWmTzUU/hqdefault.jpg" alt=""><i></i></div><div class="b"><span class="tagl">YouTube</span><h4>Как&nbsp;внедрить ИИ&nbsp;в&nbsp;школе: план на&nbsp;30&nbsp;дней для&nbsp;директора</h4></div></a>
+    </div>
+    <h3 class="sub">Подкасты</h3>
+    <div class="vids two">
+      <a class="vid" href="https://www.youtube.com/watch?v=HkY3B9Q5YGc" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/HkY3B9Q5YGc/hqdefault.jpg" alt=""><i></i></div><div class="b"><span class="tagl">«ПрофПедТехПодкаст»</span><h4>Технологии в&nbsp;образовании, или&nbsp;Как&nbsp;мы&nbsp;перестали бояться нейросетей</h4></div></a>
+      <a class="vid" href="https://www.youtube.com/watch?v=nHPK9241xhw" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/nHPK9241xhw/hqdefault.jpg" alt=""><i></i></div><div class="b"><span class="tagl">«Поколение ИИ»</span><h4>Учитель после ИИ: кого заменит нейросеть, а&nbsp;кто&nbsp;станет незаменимым?</h4></div></a>
+    </div>
+    <h3 class="sub">Выступления на&nbsp;Учи.ру</h3>
+    <div class="vids">
+      <a class="vid" href="https://vkvideo.ru/live-226807717_456240682" target="_blank" rel="noopener"><div class="th"><img src="img/u1.jpg" alt=""><i></i></div><div class="b"><span class="tagl">Учи.ру&nbsp;· ВК&nbsp;Видео</span><h4>Уроки нового поколения: удивляем учеников с&nbsp;помощью нейросетей</h4></div></a>
+      <a class="vid" href="https://vkvideo.ru/video-226807717_456240250" target="_blank" rel="noopener"><div class="th"><img src="img/u2.jpg" alt=""><i></i></div><div class="b"><span class="tagl">Учи.ру&nbsp;· ВК&nbsp;Видео</span><h4>Нейросети для&nbsp;учителя начальных классов: создаем рабочие листы, планы занятий и&nbsp;сценарии игр</h4></div></a>
+      <a class="vid" href="https://vkvideo.ru/video-226807717_456240142" target="_blank" rel="noopener"><div class="th"><img src="img/u3.jpg" alt=""><i></i></div><div class="b"><span class="tagl">Учи.ру&nbsp;· ВК&nbsp;Видео</span><h4>Мастер-класс «Создаем креативные задания с&nbsp;помощью нейросетей для&nbsp;уроков и&nbsp;внеурочной деятельности в&nbsp;начальной школе»</h4></div></a>
+    </div>
+  </div>
+</section>
+<section id="talks" class="alt">
+  <div class="wrap">
+    <div class="car-head">
+      <div><h2>Где&nbsp;выступала</h2><p class="lead">Вебинары, фестивали и&nbsp;воркшопы для&nbsp;учителей. Листайте.</p></div>
+      <div class="arrows"><button id="prev" aria-label="Назад">←</button><button id="next" aria-label="Вперед">→</button></div>
+    </div>
+    <div class="track" id="track">
+      <div class="slide wide"><img src="img/foxford.jpg" alt="Выступление на Фоксфорде"><div class="cap"><b>Фоксфорд</b><span>Выступление для&nbsp;учителей</span></div></div>
+      <div class="slide"><img src="img/geekteachers.jpg" alt="Фестиваль Гиктичерс" style="object-position:center 70%"><div class="cap"><b>Гиктичерс</b><span>Фестиваль для&nbsp;учителей</span></div></div>
+      <div class="slide"><img src="img/workshop-hall.jpg" alt="Воркшоп для учителей" style="object-position:center 65%"><div class="cap"><b>Воркшоп для&nbsp;учителей</b><span>Очно</span></div></div>
+      <div class="slide"><img src="img/workshop-nature.jpg" alt="Выступление на Летней школе"><div class="cap"><b>Летняя школа</b><span>Выступление для&nbsp;учителей</span></div></div>
+      <div class="slide"><img src="img/online-center.jpg" alt="Онлайн-воркшоп" style="object-position:center 20%"><div class="cap"><b>Онлайн-воркшоп</b><span>Для&nbsp;команды школы</span></div></div>
+      <div class="slide wide"><img src="img/progressme.jpg" alt="Практикум Progress.me" style="object-position:center 30%"><div class="cap"><b>Progress.me</b><span>Практикум</span></div></div>
+      <div class="slide wide"><img src="img/uchiru.jpg" alt="Вебинар Учи.ру"><div class="cap"><b>Учи.ру</b><span>Вебинар «Уроки нового поколения»</span></div></div>
+    </div>
+  </div>
+</section>
+<section id="reviews">
+  <div class="wrap">
+    <h2>Что&nbsp;говорят школы</h2>
+    <p class="lead">Отзывы после воркшопов.</p>
+    <div class="reviews">
+      <blockquote><p>Вы&nbsp;справились на&nbsp;100%. Я&nbsp;волновалась, как&nbsp;все&nbsp;пройдет: в&nbsp;команде есть скептики и&nbsp;учителя с&nbsp;большим стажем. Но&nbsp;уже&nbsp;во&nbsp;время обучения педагоги сами начали пробовать и&nbsp;задавать вопросы. После воркшопа я&nbsp;обзвонила педагогов, все&nbsp;очень довольны.</p><cite>Руководитель семейной школы, классы 1–6</cite></blockquote>
+      <blockquote><p>Нейросети как&nbsp;океан, исследованы нами на&nbsp;2%, и&nbsp;сегодня мы&nbsp;посмотрели на&nbsp;обычные задачи под&nbsp;другим углом: а&nbsp;что, так&nbsp;можно было?</p><cite>Руководитель языкового центра</cite></blockquote>
+      <blockquote><p>Все&nbsp;хорошо, пользуются для&nbsp;составления планов занятий.</p><cite>Школа в&nbsp;Алматы, через время после воркшопа</cite></blockquote>
+      <blockquote><p>Очень полезно и&nbsp;креативно. Great lesson for us. Merci beaucoup, c'était vraiment intéressant.</p><cite>Педагоги двуязычной школы в&nbsp;Дубае</cite></blockquote>
+    </div>
+  </div>
+</section>
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div><h3>Связаться с&nbsp;Марго</h3><p>edugamechange@gmail.com · Telegram @kmargot</p></div>
+      <div class="btns"><a class="btn" href="https://t.me/kmargot" target="_blank" rel="noopener">Связаться в&nbsp;Telegram</a><a class="btn" href="https://vk.ru/margoiai" target="_blank" rel="noopener">Связаться в&nbsp;ВК</a></div>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">© Марго Краюшкина</div></footer>
+<script>
+(function(){
+  var t=document.getElementById('track');
+  function step(){var s=t.querySelector('.slide');return s.getBoundingClientRect().width+18}
+  document.getElementById('next').onclick=function(){t.scrollBy({left:step(),behavior:'smooth'})};
+  document.getElementById('prev').onclick=function(){t.scrollBy({left:-step(),behavior:'smooth'})};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'){t.scrollBy({left:step(),behavior:'smooth'})}
+    if(e.key==='ArrowLeft'){t.scrollBy({left:-step(),behavior:'smooth'})}
+  });
+})();
+</script>
+</body>
+</html>
